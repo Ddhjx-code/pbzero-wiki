@@ -3,7 +3,7 @@
   "title": "Phantom Blade Zero Collectibles - Every Type and What Each One Does",
   "description": "Phantom Blade Zero tracks collectibles per map with a total and a completion percentage. Three special items permanently raise Sha-chi, attack and health; bells clear map fog and serve as fast travel. Bilingual names included.",
   "keyword": "phantom blade zero collectibles, memory flower, sha-chi amber, black stone fragment, bells fast travel, phantom blade zero completion percentage",
-  "lastUpdated": "2026-11-17",
+  "lastUpdated": "2026-12-10",
   "facts": [
     {
       "label": "Collectible categories",
@@ -62,7 +62,7 @@
     {
       "id": "not-collectibles",
       "title": "What Is Not a Collectible",
-      "content": "<p>Worth separating, because pre-launch lists on other sites blur these:</p><ul><li><strong>Weapons and Phantom Edges</strong> are equipment, tracked on their own pages (<a href=\"/weapons\">main weapons</a>, <a href=\"/phantom-edges\">Phantom Edges</a>). Some are found in the world, and Phantom Edges are also obtained probabilistically, not only as pinned pickups.</li><li><strong>Flasks and accessories</strong> are equipment slots - two flask slots and six accessory slots - rather than a completion category.</li><li><strong>Remnant Spark</strong>, the resource Phantom Edges consume, drops probabilistically from kills. It is a currency, not something you collect once.</li></ul><p class=\"text-sm text-gray-500\">Terminology and structure on this page come from the <a href=\"https://wiki.biligame.com/yingzhiren/%E6%94%B6%E9%9B%86%E8%A6%81%E7%B4%A0\" rel=\"noopener nofollow\" target=\"_blank\">影之刃 WIKI on BWIKI</a> - specifically the 收集要素 page (revision 3145, last edited 2026-10-13) and the 战斗系统 page, which independently confirm the same three item effects. That wiki is run by the moderators of the 影之刃 Baidu Tieba and states it has no affiliation with S-GAME. Anything below that is community-sourced rather than first-party is labelled as such, and no counts or percentages have been published before release.</p>"
+      "content": "<p>Worth separating, because pre-launch lists on other sites blur these:</p><ul><li><strong>Weapons and Phantom Edges</strong> are equipment, tracked in the tables on (<a href=\"/weapons\">main weapons</a>, <a href=\"/phantom-edges\">Phantom Edges</a>). Some are found in the world, and Phantom Edges are also obtained probabilistically, not only as pinned pickups.</li><li><strong>Flasks and accessories</strong> are equipment slots - two flask slots and six accessory slots - rather than a completion category.</li><li><strong>Remnant Spark</strong>, the resource Phantom Edges consume, drops probabilistically from kills. It is a currency, not something you collect once.</li></ul><p class=\"text-sm text-gray-500\">Terminology and structure on this page come from the <a href=\"https://wiki.biligame.com/yingzhiren/%E6%94%B6%E9%9B%86%E8%A6%81%E7%B4%A0\" rel=\"noopener nofollow\" target=\"_blank\">影之刃 WIKI on BWIKI</a> - specifically the 收集要素 page (revision 3145, last edited 2026-10-13) and the 战斗系统 page, which independently confirm the same three item effects. That wiki is run by the moderators of the 影之刃 Baidu Tieba and states it has no affiliation with S-GAME. Anything below that is community-sourced rather than first-party is labelled as such, and no counts or percentages have been published before release.</p>"
     }
   ]
 }
