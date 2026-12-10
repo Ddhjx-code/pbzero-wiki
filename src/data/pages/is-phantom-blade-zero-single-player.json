@@ -63,7 +63,7 @@
     {
       "id": "caveat",
       "title": "Caveat",
-      "content": "<p>This is stated against the shipped game rather than against a pre-release announcement: there is <strong>no co-op, no PvP and no online component</strong>, and nothing in patch 1.0302256 added one. The caveat that remains is only about the future - a studio can always add a mode later - so the statement here is that none exists today, not that none ever will.</p><p><a href=\"/release-date\">The release date page</a> has the current build, and <a href=\"/patch-notes\">the patch notes</a> track what each update actually changed.</p>"
+      "content": "<p>This is stated against the shipped game rather than against a pre-release announcement: there is <strong>no co-op, no PvP and no online component</strong>, and nothing in patch 1.0302256 added one. The caveat that remains is only about the future - a studio can always add a mode later - so the statement here is that none exists today, not that none ever will.</p><p><a href=\"/release-date\">The release date page</a> has the current build, and the patch notes track what each update actually changed.</p>"
     }
   ]
 }

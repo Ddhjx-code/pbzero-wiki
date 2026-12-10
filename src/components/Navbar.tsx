@@ -18,7 +18,7 @@ const NAV_LINKS = [
   { href: "/boss-list", label: "Bosses" },
   { href: "/map", label: "Map" },
   { href: "/trophy-guide", label: "Trophies" },
-  { href: "/blades", label: "Weapons" },
+  { href: "/weapons", label: "Weapons" },
   { href: "/news", label: "News" },
 ];
 

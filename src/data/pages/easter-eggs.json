@@ -5,12 +5,30 @@
   "keyword": "phantom blade zero easter eggs, pbz references, phantom blade zero callbacks, shadow of the eraser morse code, phantom blade zero original game",
   "lastUpdated": "2026-10-27",
   "facts": [
-    { "label": "Returning skills", "value": "Two showcased in the launch trailer: the finishing dive of the Shadow class and the fire vortex of the Blazing Blade class, from the earlier mobile entries" },
-    { "label": "Returning characters", "value": "Changhong and Lei Dang appear as adversaries; Mu Xiaokui returns with her attendants Yu Yao and Tie Gui" },
-    { "label": "Weapon names that are people", "value": "The community roster lists 黑伤, 紫冥, 令剑 and 玉音子佩剑 - which match Order codenames and owners in series references" },
-    { "label": "The studio's own motif", "value": "Red threads appear in the franchise's earliest logo, before this game existed" },
-    { "label": "Confirmed prop reuse", "value": "The physical lion head from the Lion Dance boss was exhibited as a development prop in October 2026" },
-    { "label": "Caveat", "value": "This game is a reboot, so callbacks are references rather than continuity" }
+    {
+      "label": "Returning skills",
+      "value": "Two showcased in the launch trailer: the finishing dive of the Shadow class and the fire vortex of the Blazing Blade class, from the earlier mobile entries"
+    },
+    {
+      "label": "Returning characters",
+      "value": "Changhong and Lei Dang appear as adversaries; Mu Xiaokui returns with her attendants Yu Yao and Tie Gui"
+    },
+    {
+      "label": "Weapon names that are people",
+      "value": "The community roster lists 黑伤, 紫冥, 令剑 and 玉音子佩剑 - which match Order codenames and owners in series references"
+    },
+    {
+      "label": "The studio's own motif",
+      "value": "Red threads appear in the franchise's earliest logo, before this game existed"
+    },
+    {
+      "label": "Confirmed prop reuse",
+      "value": "The physical lion head from the Lion Dance boss was exhibited as a development prop in October 2026"
+    },
+    {
+      "label": "Caveat",
+      "value": "This game is a reboot, so callbacks are references rather than continuity"
+    }
   ],
   "sections": [
     {
@@ -26,7 +44,7 @@
     {
       "id": "characters",
       "title": "Returning Faces, Now On The Other Side",
-      "content": "<p>Three callbacks in the trailer&apos;s combat reel are characters rather than moves:</p><ul><li><strong>Changhong (长鸿)</strong> - a veteran of the earlier games, shown here fighting Soul from horseback with a spear.</li><li><strong>Lei Dang (雷当)</strong> - also returning, and the closing fight of the trailer&apos;s combat section.</li><li><strong>Mu Xiaokui (沐小葵) with Yu Yao and Tie Gui (玉妖、铁鬼)</strong> - the Order&apos;s young mistress, shown in a new form fighting alongside the two attendants who raised her in the earlier stories.</li></ul><p>The pairing is the point: in the original games those two attendants are defined as her guards and stand-ins, so seeing all three in one encounter is a deliberate callback to that relationship rather than an arbitrary party design. Their own pages carry the footage details: <a href=\"/xiaokui-guarded-fight\">Mu Xiaokui&apos;s encounter</a>, <a href=\"/changhong-boss\">Changhong</a> and <a href=\"/leidang-boss\">Lei Dang</a>, all listed on the <a href=\"/boss-list\">boss list</a>.</p>"
+      "content": "<p>Three callbacks in the trailer&apos;s combat reel are characters rather than moves:</p><ul><li><strong>Changhong (长鸿)</strong> - a veteran of the earlier games, shown here fighting Soul from horseback with a spear.</li><li><strong>Lei Dang (雷当)</strong> - also returning, and the closing fight of the trailer&apos;s combat section.</li><li><strong>Mu Xiaokui (沐小葵) with Yu Yao and Tie Gui (玉妖、铁鬼)</strong> - the Order&apos;s young mistress, shown in a new form fighting alongside the two attendants who raised her in the earlier stories.</li></ul><p>The pairing is the point: in the original games those two attendants are defined as her guards and stand-ins, so seeing all three in one encounter is a deliberate callback to that relationship rather than an arbitrary party design. Their own pages carry the footage details: Mu Xiaokui&apos;s encounter, Changhong and Lei Dang, all listed on the <a href=\"/boss-list\">boss list</a>.</p>"
     },
     {
       "id": "weapons",
@@ -36,7 +54,7 @@
     {
       "id": "motifs",
       "title": "Motifs And Physical Props",
-      "content": "<ul><li><strong>Red threads.</strong> The director&apos;s own explanation of the motif predates this game - the threads appear in the earliest logo of the franchise, and he describes them as unseen hands with everyone tied to the far ends. The concept is on the <a href=\"/lore\">lore page</a>.</li><li><strong>The lion head.</strong> The physical prop built for the <a href=\"/lion-dance-boss\">Lion Dance boss</a> was exhibited in Beijing in October 2026 alongside Soul&apos;s blade and mask, so the boss&apos;s design exists as an object the team handled.</li><li><strong>Organization wanted posters.</strong> The collector&apos;s box includes an ink-wash wanted-poster print, which is the setting&apos;s own paperwork as merch: see <a href=\"/collectors-edition\">collector&apos;s edition</a>.</li></ul>"
+      "content": "<ul><li><strong>Red threads.</strong> The director&apos;s own explanation of the motif predates this game - the threads appear in the earliest logo of the franchise, and he describes them as unseen hands with everyone tied to the far ends. The concept is on the <a href=\"/lore\">lore page</a>.</li><li><strong>The lion head.</strong> The physical prop built for the Lion Dance boss was exhibited in Beijing in October 2026 alongside Soul&apos;s blade and mask, so the boss&apos;s design exists as an object the team handled.</li><li><strong>Organization wanted posters.</strong> The collector&apos;s box includes an ink-wash wanted-poster print, which is the setting&apos;s own paperwork as merch: see <a href=\"/collectors-edition\">collector&apos;s edition</a>.</li></ul>"
     },
     {
       "id": "not-counted",

@@ -23,10 +23,10 @@ const ENTITY_LINKS: ReadonlyArray<readonly [RegExp, string]> = [
   [/\b66 Days\b|\bSixty-Six Days\b/, "/difficulty-modes"],
   [/\bHellwalker\b/, "/difficulty-modes"],
   [/\bsingle-player\b/i, "/is-phantom-blade-zero-single-player"],
-  [/\bpre-order(?:ing)?\b/i, "/pre-order-guide"],
+  [/\bpre-order(?:ing)?\b/i, "/release-date"],
   [/\bDLSS\b/, "/pc-requirements"],
   [/\bUnreal Engine 5\b/, "/pc-requirements"],
-  [/\bEpic Games Store\b/, "/pre-order-guide"],
+  [/\bEpic Games Store\b/, "/release-date"],
   [/\bsystem requirements\b/i, "/pc-requirements"],
   // Studio
   [/\bS-GAME\b/, "/s-game"],

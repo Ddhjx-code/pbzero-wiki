@@ -12,6 +12,11 @@ export interface PageFact {
   value: string;
 }
 
+export interface PageQA {
+  q: string;
+  a: string;
+}
+
 export interface PageContent {
   slug: string;
   title: string;
@@ -19,6 +24,7 @@ export interface PageContent {
   keyword: string;
   lastUpdated: string;
   facts?: PageFact[];
+  qa?: PageQA[];
   map?: {
     area: string;
     flag?: string;

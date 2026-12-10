@@ -9,6 +9,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import SubNav from "@/components/SubNav";
 import MobileToc from "@/components/MobileToc";
 import FactsCard from "@/components/FactsCard";
+import QuickAnswers from "@/components/QuickAnswers";
 import TopicNav from "@/components/TopicNav";
 import PageSources from "@/components/PageSources";
 import CategoryTags from "@/components/CategoryTags";
@@ -117,6 +118,22 @@ export default function SlugPage({ params }: PageProps) {
           }}
         />
       )}
+      {content.qa && content.qa.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: content.qa.map((item) => ({
+                "@type": "Question",
+                name: item.q,
+                acceptedAnswer: { "@type": "Answer", text: item.a },
+              })),
+            }),
+          }}
+        />
+      )}
       {params.slug === "faq" && (
         <script
           type="application/ld+json"
@@ -158,6 +175,8 @@ export default function SlugPage({ params }: PageProps) {
         <MobileToc sections={content.sections} />
 
         <FactsCard facts={content.facts} currentSlug={params.slug} />
+
+        <QuickAnswers qa={content.qa} />
 
         <div className="space-y-8">
           {content.sections.map((section) => (

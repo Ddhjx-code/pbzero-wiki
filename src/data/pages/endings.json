@@ -1,5 +1,5 @@
 {
-  "title": "Phantom Blade Zero Endings - All 4 Endings and How to Unlock Them",
+  "title": "Phantom Blade Zero All 4 Endings - How to Unlock",
   "description": "Phantom Blade Zero has four endings, not eight. Annihilation, Long Roar, the true ending Final Battle, and the secret Undying Grudge - what each one needs, and which mistake locks you out of the platinum.",
   "keyword": "phantom blade zero endings, phantom blade zero how many endings, phantom blade zero true ending, phantom blade zero final battle, phantom blade zero undying grudge",
   "facts": [
@@ -74,5 +74,23 @@
       "content": "<p>Ending names and counts: IGN's <em>All Endings and Requirements</em>, cross-checked against Polygon's true-ending guide, GamingBolt's prerequisites guide and VGTimes. The 66 Days save-deletion behaviour is described the same way by IGN and VGTimes. Chinese-language confirmation of the secret ending's name, 饮恨江湖, comes from the same guides and matches the pre-launch material this site already published.</p><p>Not confirmed: whether Long Roar and Final Battle share a cutscene, how many variants exist within each ending, and whether any ending is difficulty-gated. Nothing found suggests difficulty affects the ending.</p>"
     }
   ],
-  "lastUpdated": "2026-11-09"
+  "lastUpdated": "2026-11-23",
+  "qa": [
+    {
+      "q": "How many endings does Phantom Blade Zero have?",
+      "a": "Four. The eight-ending figure that circulated before release is wrong; four is the post-launch confirmed count, and three of them can be reached on a single save file."
+    },
+    {
+      "q": "How do you get the true ending?",
+      "a": "Complete every purple Tale before climbing to Mount Soulrend. That unlocks Final Battle, called the Perfect Ending internally, and the With Heart and Blood gold trophy. Leave a purple Tale unfinished and the same route forks into a lesser ending."
+    },
+    {
+      "q": "Can I get all endings in one playthrough?",
+      "a": "No, three of the four. Annihilation, Long Roar and Final Battle all come from one save. Undying Grudge only triggers by failing the 66 Days mode, so it needs a separate run."
+    },
+    {
+      "q": "Is there a point of no return?",
+      "a": "Yes - the climb to Mount Soulrend, after the Mirage Estate in Pangzhen, locks in your ending. Finish every purple Tale before you start it, because there is no way back down to clean them up afterwards."
+    }
+  ]
 }

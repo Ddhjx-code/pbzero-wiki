@@ -18,13 +18,13 @@ const QUICK_LINKS = [
 const DATABASES = [
   { href: "/boss-order", emoji: "🧭", title: "Boss Order", desc: "All 60, in the order you meet them" },
   { href: "/boss-list", emoji: "📋", title: "All 60 Bosses", desc: "Grouped by region" },
-  { href: "/blades", emoji: "🗡️", title: "Blades", desc: "26 with a recorded location" },
+  { href: "/weapons", emoji: "🗡️", title: "Weapons", desc: "26 blades, 16 edges, locations" },
   { href: "/phantom-edges", emoji: "🌀", title: "Phantom Edges", desc: "16 secondary arms" },
   { href: "/boss-drops", emoji: "🎁", title: "Boss Drops", desc: "Who drops what" },
   { href: "/bosses-by-class", emoji: "🏷️", title: "Bosses by Class", desc: "Story, optional, rematch" },
   { href: "/trophy-list", emoji: "🏆", title: "Trophy List", desc: "All 36 PS5 trophies" },
   { href: "/trophy-guide", emoji: "🏅", title: "Trophy Guide", desc: "Platinum roadmap and missables" },
-  { href: "/patch-notes", emoji: "🔧", title: "Patch Notes", desc: "1.0302256 and what it changed" },
+  { href: "/news", emoji: "🔧", title: "News & Updates", desc: "Patch 1.0302256 and announcements" },
 ];
 
 const STATS = [

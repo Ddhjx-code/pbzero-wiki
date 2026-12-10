@@ -15,7 +15,7 @@ const FOOTER_GROUPS: { heading: string; links: { href: string; label: string }[]
       { href: "/faq", label: "FAQ" },
       { href: "/difficulty-modes", label: "Difficulty Modes" },
       { href: "/how-long-to-beat", label: "How Long to Beat" },
-      { href: "/patch-notes", label: "Patch Notes" },
+      { href: "/news", label: "News & Patch Notes" },
     ],
   },
   {
@@ -25,7 +25,7 @@ const FOOTER_GROUPS: { heading: string; links: { href: string; label: string }[]
       { href: "/boss-order", label: "Boss Order" },
       { href: "/boss-guide", label: "Boss Strategies" },
       { href: "/combat", label: "Combat System" },
-      { href: "/blades", label: "Blades" },
+      { href: "/weapons", label: "Weapons" },
       { href: "/phantom-edges", label: "Phantom Edges" },
       { href: "/best-build", label: "Best Build" },
     ],

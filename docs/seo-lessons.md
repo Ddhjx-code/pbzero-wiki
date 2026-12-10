@@ -99,3 +99,33 @@ Bing 每天抓首页，首页直接链到那 154 页里的 100 页，它照样�
 **抓取配额假设**：Bing 每天抓 15–19 个 URL，全花在重抓已知页面，没有余量发现新地址。
 
 如果成立，减少页面数 + 提高单页深度会比增加页面更有效。当前用 `/one-handed-blades` 做探针，判定标准写在 `reports/2026-11-20-class-page-experiment.md`。**未经该实验验证前，不要按这个假设大规模删页。**
+
+---
+
+## 七、IndexNow：比等自然发现快几个数量级（2026-11-23 实测）
+
+前面几节一直在讲「发现配额是窄门」——抽样 13 页发现率 23%，自然发现批次固定在每天 16:00、每批 1–3 个新 URL，按这个速度 154 个未抓页要等 100 天。今天推了 8 个改动 URL 进 IndexNow，结果：
+
+| 页面 | 推送后 `LastCrawledDate` |
+|---|---|
+| e33 `/build-verso` | 19:31（同一分钟） |
+| e33 `/build-lune` | 19:31 |
+| e33 `/build-maelle` | 19:31 |
+| pbzero `/weapons` | 19:31 |
+
+推送发生在 19:31，抓取也发生在 19:31。**自然发现是窄门，IndexNow 是侧门。**
+
+三条要注意的：
+
+1. **`DiscoveryDate` 不会变。** 它记的是「第一次知道这个 URL 存在」，所以你会看到「发现日期是几个月前、抓取日期是刚才」——这是正常的，不代表推送无效。判断有没有被抓，只看 `LastCrawledDate`。
+2. **`GetUrlInfo` 有 host 级限流**，连查五六个 URL 就会返回 `{"ErrorCode":5,"Message":"ERROR!!! ThrottleHost"}`。批量核查要分批，或者隔几分钟。
+3. **抓取快 ≠ 排名快。** 这只是把内容送进索引，位置还是要靠内容竞争。别把「Bing 来抓了」当成「排名会动」。
+
+落到流程上：**每次部署后立刻推 IndexNow，不要等。** 共享脚本 `/AI/workspace/seo_game/scripts/push-changed.py` 就是干这个的：
+
+```bash
+python3 scripts/push-changed.py pbzero /weapons,/characters,/boss-guide
+python3 scripts/push-changed.py e33 /build-verso,/build-lune
+```
+
+只推改动页，不要每次全量推 sitemap（`submit-index.py --indexnow`）——全量容易被限流，而且没有意义。

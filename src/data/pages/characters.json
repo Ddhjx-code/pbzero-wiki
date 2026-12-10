@@ -1,13 +1,13 @@
 {
-  "title": "Phantom Blade Zero Characters - Soul, Zuoshang, Mu Xiaokui & More",
+  "title": "Phantom Blade Zero Characters - Soul & the Cast",
   "description": "Every Phantom Blade Zero character confirmed by S-GAME: Soul is the only playable protagonist, with Zuoshang, Mu Xiaokui, The Flesh Sculptor and Mo Yuan around him.",
   "keyword": "phantom blade zero characters",
-  "lastUpdated": "2026-10-27",
+  "lastUpdated": "2026-11-23",
   "sections": [
     {
       "id": "playable-characters",
       "title": "Who You Can Actually Play",
-      "content": "<p><strong>One character. Soul.</strong> The Wikipedia entry for the game lists its mode as single-player and states plainly that &ldquo;the player controls the elite assassin Soul&rdquo;, and the official PlayStation.Blog breakdown from the August 2026 State of Play describes the same thing from the design side: you are Soul walking the Wulin, meeting citizens, taking side quests that can open new story paths. No second playable character has been announced.</p><p>An earlier version of this page claimed four playable characters and named <em>The Chord</em> among them. That was wrong, and the mistake is instructive rather than just embarrassing: <strong>The Chord is a real Phantom Blade character</strong>, but from the series' mobile entries - <a href=\"/is-phantom-blade-zero-single-player\">Phantom Blade: Executioners</a> and Phantom Blade 3 - where Soul, Mu Xiaokui, Zuo Shang, The Chord and Lackey are all playable together. Those rosters do not carry into Phantom Blade Zero, and reading a mobile-game character list onto this one is how a lot of pre-launch &ldquo;information&rdquo; about this game has been manufactured.</p><p>The likeliest source of the confusion is the music. Composer Caisheng Bo confirmed that Soul, Mu Xiaokui and Zuoshang each have their own thematic melody, and that all three descend from the same A minor theme so they blend. Three characters with three leitmotifs reads like three playable characters. It is not.</p>"
+      "content": "<p><strong>One playable character: Soul.</strong> Phantom Blade Zero is single-player with no co-op and no character select - every other name on this page is an NPC.</p><p>The Wikipedia entry for the game lists its mode as single-player and states plainly that &ldquo;the player controls the elite assassin Soul&rdquo;, and the official PlayStation.Blog breakdown from the August 2026 State of Play describes the same thing from the design side: you are Soul walking the Wulin, meeting citizens, taking side quests that can open new story paths. No second playable character has been announced.</p><p>An earlier version of this page claimed four playable characters and named <em>The Chord</em> among them. That was wrong, and the mistake is instructive rather than just embarrassing: <strong>The Chord is a real Phantom Blade character</strong>, but from the series' mobile entries - <a href=\"/is-phantom-blade-zero-single-player\">Phantom Blade: Executioners</a> and Phantom Blade 3 - where Soul, Mu Xiaokui, Zuo Shang, The Chord and Lackey are all playable together. Those rosters do not carry into Phantom Blade Zero, and reading a mobile-game character list onto this one is how a lot of pre-launch &ldquo;information&rdquo; about this game has been manufactured.</p><p>The likeliest source of the confusion is the music. Composer Caisheng Bo confirmed that Soul, Mu Xiaokui and Zuoshang each have their own thematic melody, and that all three descend from the same A minor theme so they blend. Three characters with three leitmotifs reads like three playable characters. It is not.</p>"
     },
     {
       "id": "soul",
@@ -37,7 +37,7 @@
     {
       "id": "key-npcs",
       "title": "Confirmed Named Characters",
-      "content": "<p>These names appear in official material or in reporting that cites it. Role descriptions are limited to what has actually been stated.</p><table><thead><tr><th>Character</th><th>What is confirmed</th></tr></thead><tbody><tr><td><a href=\"/characters\">Soul</a></td><td>Protagonist, playable; ex-Order assassin; 66 days to live</td></tr><tr><td>Zuoshang</td><td>Former blood brother, now enemy; inflicted Soul's heart wound; played by Zhang Xince</td></tr><tr><td>Mu Xiaokui</td><td>Order founder's daughter; played by Zhang Jinzhi; subject of the pre-order teaser</td></tr><tr><td>Mo Yuan</td><td>Played by Donnie Yen, who is also the kung fu creative consultant</td></tr><tr><td>The Flesh Sculptor</td><td>Mysterious healer; revived Soul with a tainted heart</td></tr><tr><td>The Order's patriarch</td><td>Murdered; the crime Soul is framed for; identified in some coverage as his adoptive father</td></tr><tr><td>Seven Stars</td><td>A name attached to a formation and to a boss; see the <a href=\"/boss-guide\">boss guide</a></td></tr></tbody></table><p>Longer NPC lists circulating elsewhere - Dinghai, Old Beggar, Tang Li, Guizhi, Dugu Linghe - could not be traced to an official source during this pass, so they are omitted rather than repeated. If they are real, they will reappear with citations after release.</p> The non-playable subset is indexed separately at <a href=\"/npcs\">NPCs</a>."
+      "content": "<p>These names appear in official material or in reporting that cites it. Role descriptions are limited to what has actually been stated.</p><table><thead><tr><th>Character</th><th>What is confirmed</th></tr></thead><tbody><tr><td><a href=\"/characters\">Soul</a></td><td>Protagonist, playable; ex-Order assassin; 66 days to live</td></tr><tr><td>Zuoshang</td><td>Former blood brother, now enemy; inflicted Soul's heart wound; played by Zhang Xince</td></tr><tr><td>Mu Xiaokui</td><td>Order founder's daughter; played by Zhang Jinzhi; subject of the pre-order teaser</td></tr><tr><td>Mo Yuan</td><td>Played by Donnie Yen, who is also the kung fu creative consultant</td></tr><tr><td>The Flesh Sculptor</td><td>Mysterious healer; revived Soul with a tainted heart</td></tr><tr><td>The Order's patriarch</td><td>Murdered; the crime Soul is framed for; identified in some coverage as his adoptive father</td></tr><tr><td>Seven Stars</td><td>A name attached to a formation and to a boss; see the <a href=\"/boss-guide\">boss guide</a></td></tr></tbody></table><p>Longer NPC lists circulating elsewhere - Dinghai, Old Beggar, Tang Li, Guizhi, Dugu Linghe - could not be traced to an official source during this pass, so they are omitted rather than repeated. If they are real, they will reappear with citations after release.</p> The non-playable subset is indexed separately at NPCs."
     }
   ],
   "facts": [
@@ -68,6 +68,28 @@
     {
       "label": "Celebrity cast",
       "value": "Donnie Yen as Mo Yuan"
+    }
+  ],
+  "qa": [
+    {
+      "q": "How many playable characters are in Phantom Blade Zero?",
+      "a": "One. Soul is the only character you control. The game is single-player, and every other named figure - the healer, the Order founder's daughter, Donnie Yen's character - is an NPC, an ally or a boss rather than a party member."
+    },
+    {
+      "q": "Who is the main character of Phantom Blade Zero?",
+      "a": "Soul, an assassin of the Order. The story follows him from his return to the Order through the conspiracy that turns his blood brother Zuo Shang into his rival, and he holds the only playable moveset in the game."
+    },
+    {
+      "q": "Is Donnie Yen in Phantom Blade Zero?",
+      "a": "Yes, though not as a voice role. Donnie Yen provides the face and motion capture for Mo Yuan, and has been credited as the game's creative consultant on kung fu since 2023. Mo Yuan is a story character, not a playable one."
+    },
+    {
+      "q": "Who is Mu Xiaokui?",
+      "a": "Mu Xiaokui is the daughter of the Order's founder and a gifted young fighter being positioned as a future leader, caught between her place in the Jianghu and her family name. She grew up alongside Soul. She is not playable."
+    },
+    {
+      "q": "Who heals Soul in Phantom Blade Zero?",
+      "a": "The Flesh Sculptor, the healer who brings Soul back and revives him with a tainted heart - which is what starts the 66-day clock the whole story runs on. There is no party healer to field, because Soul is the only character you control."
     }
   ]
 }

@@ -1,13 +1,723 @@
 {
   "redirects": [
     {
-      "source": "/the-hunt",
-      "destination": "/hunt",
+      "source": "/a-tempered-ten",
+      "destination": "/trophy-list",
       "permanent": true
     },
     {
-      "source": "/puppet-boss",
-      "destination": "/puppet-scavenger",
+      "source": "/a-thousand-cups-drained",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/a-wanderers-honor",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/aberrant-three-faced-puppet",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/acolyte-guhe",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/acolyte-hansui",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/acolyte-lei-ting",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/acolyte-yanru",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/all-dreams-must-end",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/all-return-to-dust",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/armybreaker",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/aureate",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/bai-chilian-lady-of-the-twin-serpents",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/baishan-stormswords",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/bashpole",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/bastion",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/bi-feng-giant-saber-commander",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/blades",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/blaze-shadow-warden-captain",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/blazing-edge",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/blizzard-blademaster",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/bonesaw",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/boss-video-guides",
+      "destination": "/boss-guide",
+      "permanent": true
+    },
+    {
+      "source": "/cavalrybane",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/changhong-boss",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/collectors-notes",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/corpse-eating-xue",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/crescent-blade",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/crossroads-of-blood",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/defy-destiny",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/double-boss-fight",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/dread-axe",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/dusk-the-puppeteer",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/even-trees-know-sorrow",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/feather-bow",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/fiend-saws",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/fire-meteor",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/flaming-mane",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/flying-dagger",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/flying-guillotine",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/forbidden-arts-beneath-the-lake",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/freezing-chaos",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/gold-masked-one",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/goldblaze",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/grief-stricken-jin",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/gu-wanyue",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/heartpiercer",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/heartrend-pipa",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/herald-of-the-veil",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/hua-deadly-betrothed",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/hua-qianxiao-the-sword-fanatic",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/huangxing-boss",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/hunt",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/hunters-chain-sickle",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/infernal-rouge",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/iron-butcher",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/iron-gauntlets",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/jade-face",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/jagged-steel",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/jagged-steel-the-frenzied-brute",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/jing-ye-the-outlaw",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/juggernaut",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/kui-yanyan",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/last-battle",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/leidang-boss",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/leng-tu",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/lion-dance-boss",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/listen-to-every-flower",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/loong-trident",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/lost-and-found",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/master-bi-hai",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/master-bi-yuan",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/master-of-the-misty-waters",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/meng-hua-merciful-lady-of-the-blossom-veil",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/mo-yuan",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/nothing-goes-to-waste",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/npcs",
+      "destination": "/characters",
+      "permanent": true
+    },
+    {
+      "source": "/one-eyed-archer",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/overwhelming-force",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/parting-hooks",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/patch-notes",
+      "destination": "/news",
+      "permanent": true
+    },
+    {
+      "source": "/peng-meng-the-axemaster",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/phantom-and-blade",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/phantom-arsenal",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/pre-order-guide",
+      "destination": "/release-date",
+      "permanent": true
+    },
+    {
+      "source": "/puppet-scavenger",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/qiu-feng-the-crimson-boneblade",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/red-the-mysterious-wraith",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/sanguine",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/sanguine-reach",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/sanguine-twin",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/saw-and-the-crusher",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/saw-it-through",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/scarlet-wraithblade",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/seamless-death",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/seven-stars",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/seven-stars-boss",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/shadowless-edge",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/skill-over-strength",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/soft-snake-sword",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/soulclaimer",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/spectral-blade",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/stone-hand-iron-fever",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/sundering-dual-axes",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/sword-against-the-seven-stars",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/the-axes-grudge",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/the-fanatics-broken-blade",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/the-four-freed",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/the-healers-legacy",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/the-hearts-journey",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/the-hunt-trophy",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/the-ladys-fan",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/the-last-of-baishan",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/the-lions-spirit-lives-on",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/the-shattered-mirror",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/the-two-blade-masters",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/the-white-shadow",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/three-wardens-fall",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/thunder-spear",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/tianxuan-bronze-sword",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/tiger-cannon",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/together-till-the-end",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/wan-jun-the-coppermaul",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/white-serpent-and-crimson-viper",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/whiteshadow",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/wild-oriole-sword",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/will-we-meet-again",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/with-heart-and-blood",
+      "destination": "/trophy-list",
+      "permanent": true
+    },
+    {
+      "source": "/wolfjaw",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/wooden-sanguine",
+      "destination": "/weapons",
+      "permanent": true
+    },
+    {
+      "source": "/wu-lengshuang-the-soft-sword",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/wu-xuan-the-fallen-general",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/xiaokui-guarded-fight",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/xie-qiudong-the-divine-healer",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/yan-qiansui-the-zither-maiden",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/you-loong-blackwater-crew-leader",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/yu-ding-no-12-crescent-blade-puppet",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/yubi-the-swordfighter-puppet",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/yucong-the-twisted-puppet",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/yuzan-the-musician-puppet",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/zhu-yuan",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/zhuo-bi-the-gatekeeper",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/zuo-shang",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/zuo-shang-the-true-long",
+      "destination": "/boss-list",
       "permanent": true
     },
     {
@@ -17,7 +727,17 @@
     },
     {
       "source": "/drunken-sword-boss",
-      "destination": "/hua-qianxiao-the-sword-fanatic",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/puppet-boss",
+      "destination": "/boss-list",
+      "permanent": true
+    },
+    {
+      "source": "/the-hunt",
+      "destination": "/boss-list",
       "permanent": true
     }
   ]

@@ -42,3 +42,22 @@ vercel build --prod
 Next 会把 not-found 边界写进每个页面的 RSC payload，所以页面正文里总能搜到
 "Error 404" 字样。**判断某 URL 是否真的 404 只能看 HTTP 状态码**，
 不能用文本匹配。
+
+## vercel CLI 在这台机器上的两个前提（2026-11-23 踩坑）
+
+部署报 `Error: fetch failed` 时，不是网络断了，是两个原因叠在一起：
+
+1. **Node 不读系统代理**，必须显式给环境变量：
+   `HTTPS_PROXY=http://127.0.0.1:7897 HTTP_PROXY=http://127.0.0.1:7897`。
+2. **CLI 会写 `~/Library/Application Support/com.vercel.cli/telemetry-session.json`**，
+   受限环境下 `file-unlink` 被拦截，同样表现为 `fetch failed`。
+
+完整可用的命令（token 在 `.secrets/vercel-token`，`~/.vercel` 里没有登录态）：
+
+```bash
+HTTPS_PROXY=http://127.0.0.1:7897 HTTP_PROXY=http://127.0.0.1:7897 \
+  npx vercel --prod --yes --token "$(cat .secrets/vercel-token)"
+```
+
+在沙箱隔离下这条命令一定失败；需要在无隔离（授权）模式下执行。
+另外：**项目没有接 Git 集成，push 不会触发部署**，只能 CLI 上传。

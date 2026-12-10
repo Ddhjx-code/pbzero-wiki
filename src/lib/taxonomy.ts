@@ -20,17 +20,17 @@ const SECTIONS: SectionDef[] = [
     label: "Getting Started",
     href: "/guide",
     slugs: new Set(["guide", "faq", "release-date", "is-phantom-blade-zero-a-soulslike",
-      "about", "is-phantom-blade-zero-single-player", "pre-order-guide", "pc-requirements",
+      "about", "is-phantom-blade-zero-single-player", "pc-requirements",
       "how-long-to-beat", "physical-edition", "demo", "platforms", "collectors-edition", "trophy-guide",
-      "patch-notes",
+      "news",
       "trophy-list"]),
     category: "Beginner guides",
   },
   {
     label: "Combat & Bosses",
     href: "/combat",
-    slugs: new Set(["combat", "weapons", "blades", "best-build", "boss-guide", "boss-list", "boss-order",
-      "boss-video-guides", "bosses-by-class", "boss-drops", "difficulty-modes", "seven-stars"]),
+    slugs: new Set(["combat", "weapons", "one-handed-blades", "best-build", "boss-guide", "boss-list", "boss-order",
+      "bosses-by-class", "boss-drops", "difficulty-modes"]),
     category: "Combat & Bosses",
   },
   {
@@ -42,7 +42,7 @@ const SECTIONS: SectionDef[] = [
   {
     label: "World & Exploration",
     href: "/locations",
-    slugs: new Set(["map", "locations", "collectibles", "missable", "side-quests", "phantom-edges", "npcs", "walkthrough"]),
+    slugs: new Set(["map", "locations", "collectibles", "missable", "side-quests", "phantom-edges", "walkthrough"]),
     category: "World & Exploration",
   },
   {
@@ -60,7 +60,6 @@ const SECTION_LINKS: Record<string, { label: string; href: string }[]> = {
     { label: "FAQ", href: "/faq" },
     { label: "Is It a Soulslike?", href: "/is-phantom-blade-zero-a-soulslike" },
     { label: "Is It Single-Player?", href: "/is-phantom-blade-zero-single-player" },
-    { label: "Pre-Order Guide", href: "/pre-order-guide" },
     { label: "PC Requirements", href: "/pc-requirements" },
     { label: "How Long?", href: "/how-long-to-beat" },
     { label: "Physical Edition?", href: "/physical-edition" },
@@ -76,7 +75,7 @@ const SECTION_LINKS: Record<string, { label: string; href: string }[]> = {
     { label: "Boss Guide", href: "/boss-guide" },
     { label: "Boss List", href: "/boss-list" },
     { label: "Boss Order", href: "/boss-order" },
-    { label: "Boss Video Guides", href: "/boss-video-guides" },
+    { label: "Bosses by Class", href: "/bosses-by-class" },
     { label: "Difficulty Modes", href: "/difficulty-modes" },
   ],
   "Story & Characters": [
@@ -95,7 +94,6 @@ const SECTION_LINKS: Record<string, { label: string; href: string }[]> = {
     { label: "Collectibles", href: "/collectibles" },
     { label: "Missable Content", href: "/missable" },
     { label: "Phantom Edges", href: "/phantom-edges" },
-    { label: "NPCs", href: "/npcs" },
   ],  Studio: [
     { label: "S-GAME", href: "/s-game" },
     { label: "About This Site", href: "/site-about" },

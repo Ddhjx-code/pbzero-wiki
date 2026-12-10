@@ -69,6 +69,32 @@ def totals(token, prop, host, start, end):
     return [float(m["value"]) for m in resp["rows"][0]["metricValues"]]
 
 
+def channels(token, prop, host, start, end):
+    """Sessions and engaged sessions per default channel group.
+
+    `direct` is broken out on purpose: on these three sites only 0-12% of those
+    sessions are engaged and the average duration is under 10 seconds, so the
+    channel is a bot marker rather than a real audience. Folding it into the
+    total is what made "traffic" look three times bigger than it was.
+    """
+    resp = rep.ga4(
+        token, prop, ymd(start), ymd(end), ["sessionDefaultChannelGroup"],
+        ["sessions", "engagedSessions"], limit=30, host=host,
+    )
+    out = {}
+    for _, _, vals, nums in rep.ga4_rows(resp):
+        out[vals[0]] = [int(float(n)) for n in nums]
+    return out
+
+
+def channel_of(ch, *names):
+    """GA4 spells it `Direct`; older exports use `(direct)`. Accept both."""
+    for key, val in ch.items():
+        if key.strip().strip("()").lower() in names:
+            return val
+    return [0, 0]
+
+
 def main():
     allsites.pick_working_proxy()
 
@@ -101,7 +127,12 @@ def main():
         f"- GA4 属性时区：**{tz_note}**",
         "",
         "> GA4 近实时，今天的数字是**不完整的一天**。"
-        "Search Console 有 2–3 天延迟，表里标注的是实际有数据的最晚一天，不是今天。",
+        "Search Console 有 2–3 天延迟、Bing Webmaster 约 2 天，"
+        "表里标注的是实际有数据的最晚一天，不是今天。",
+        "",
+        "> **主口径是「互动会话」（engagedSessions），不是会话数。**"
+        "三站的 `direct` 渠道互动率只有 0–12%、人均时长 10 秒以内，基本是机器人；"
+        "会话总数会被它放大，只作参考。看站点是否变好，看互动会话。",
         "",
     ]
 
@@ -134,11 +165,14 @@ def main():
             t_yest = totals(token, prop, host, yesterday, yesterday)
             t_prev = totals(token, prop, host, day_before, day_before)
             trend = daily_rows(token, prop, host, trend_start, today)
+            ch_yest = channels(token, prop, host, yesterday, yesterday)
         except RuntimeError as exc:
             blocks += header + [f"_(GA4 失败：{str(exc)[:200]})_", ""]
             continue
 
-        summary.append((host, t_today, t_yest, t_prev))
+        summary.append((host, t_today, t_yest, t_prev, ch_yest))
+        direct = channel_of(ch_yest, "direct")
+        direct_rate = f"{direct[1] / direct[0] * 100:.0f}%" if direct[0] else "—"
 
         def delta(cur, prev):
             cur, prev = int(cur), int(prev)
@@ -147,15 +181,15 @@ def main():
             return f"{cur} ({(cur - prev) / prev * 100:+.0f}%)"
 
         rows = [
+            ["昨日互动会话 **（主口径）**", delta(t_yest[2], t_prev[2])],
+            ["昨日总会话（含机器人，参考）", delta(t_yest[1], t_prev[1])],
+            ["昨日 direct 会话（≈机器人）", f"{direct[0]}，其中互动 {direct[1]}（{direct_rate}）"],
             ["昨日用户", delta(t_yest[0], t_prev[0])],
-            ["昨日会话", delta(t_yest[1], t_prev[1])],
-            ["昨日互动会话", delta(t_yest[2], t_prev[2])],
             ["昨日浏览", delta(t_yest[3], t_prev[3])],
             ["昨日互动率", f"{t_yest[4] * 100:.0f}%" if t_yest[4] <= 1 else f"{t_yest[4]:.0f}%"],
             ["昨日平均时长", f"{t_yest[5]:.0f}s"],
-            ["今日用户（截至现在）", f"{int(t_today[0])}"],
+            ["今日互动会话（截至现在）", f"{int(t_today[2])}"],
             ["今日会话（截至现在）", f"{int(t_today[1])}"],
-            ["今日互动会话", f"{int(t_today[2])}"],
         ]
         body = header + [
             f"### GA4（property {prop}）",
@@ -226,14 +260,19 @@ def main():
         blocks += body
 
     if summary:
+        def rate_of(t):
+            return f"{t[2] / t[1] * 100:.0f}%" if t[1] else "—"
+
         out += [
-            "## 三站合计",
+            "## 三站合计（互动会话 = 真人口径）",
             "",
             rep.table(
-                ["站点", "昨日用户", "昨日会话", "昨日互动", f"今日用户（截至 {dt.datetime.now():%H:%M}）"],
+                ["站点", "昨日互动会话", "昨日总会话", "互动率",
+                 f"今日互动（截至 {dt.datetime.now():%H:%M}）"],
                 [
-                    [host, str(int(t_yest[0])), str(int(t_yest[1])), str(int(t_yest[2])), str(int(t_today[0]))]
-                    for host, t_today, t_yest, _ in summary
+                    [host, str(int(t_yest[2])), str(int(t_yest[1])), rate_of(t_yest),
+                     str(int(t_today[2]))]
+                    for host, t_today, t_yest, _, _ in summary
                 ],
             ),
             "",

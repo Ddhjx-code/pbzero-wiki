@@ -5,23 +5,41 @@
   "keyword": "phantom blade zero one handed weapons",
   "lastUpdated": "2026-11-20",
   "facts": [
-    { "label": "Slot", "value": "Primary" },
-    { "label": "Blades in this class", "value": "10 of 26 recorded" },
-    { "label": "Publish a combat property", "value": "6" },
-    { "label": "Attached to a bell", "value": "2" },
-    { "label": "Tempering branches", "value": "1" },
-    { "label": "Official roster", "value": "More than 30 (August 2026 deep dive)" }
+    {
+      "label": "Slot",
+      "value": "Primary"
+    },
+    {
+      "label": "Blades in this class",
+      "value": "10 of 26 recorded"
+    },
+    {
+      "label": "Publish a combat property",
+      "value": "6"
+    },
+    {
+      "label": "Attached to a bell",
+      "value": "2"
+    },
+    {
+      "label": "Tempering branches",
+      "value": "1"
+    },
+    {
+      "label": "Official roster",
+      "value": "More than 30 (August 2026 deep dive)"
+    }
   ],
   "sections": [
     {
       "id": "overview",
       "title": "The Largest of the Three Blade Families",
-      "content": "<p>Ten of the 26 blades in <em>Phantom Blade Zero</em> that have a recorded acquisition point are classed <strong>one-handed</strong>. That makes this the largest family, ahead of dual-wield and two-handed, which sit at eight each. The official roster is bigger than any of these figures: S-GAME's August 2026 deep dive put the shipped count at more than 30 main weapons, so the ten here are the ones published sources tie to a place, not the whole set.</p><p>A one-handed blade occupies one of the two Primary slots. Soul carries two primary blades and two secondary Phantom Edges at once, and switching between the two primaries refunds stamina immediately, which is why the loadout rewards carrying a blade you would not otherwise main. Everything on this page is about that first slot; the <a href=\"/blades\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">full blade index</a> covers all 26 across the three classes, and the <a href=\"/weapons\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">weapons hub</a> covers the system and the Phantom Edges.</p><p>The ten are worth reading together rather than one at a time, because the pattern is in the spread: two are handed to you by the story, two are tied to bells, four sit in the open world, one is a boss drop and one only exists as a Tempering result. No two of them are obtained the same way twice in a row.</p>"
+      "content": "<p>Ten of the 26 blades in <em>Phantom Blade Zero</em> that have a recorded acquisition point are classed <strong>one-handed</strong>. That makes this the largest family, ahead of dual-wield and two-handed, which sit at eight each. The official roster is bigger than any of these figures: S-GAME's August 2026 deep dive put the shipped count at more than 30 main weapons, so the ten here are the ones published sources tie to a place, not the whole set.</p><p>A one-handed blade occupies one of the two Primary slots. Soul carries two primary blades and two secondary Phantom Edges at once, and switching between the two primaries refunds stamina immediately, which is why the loadout rewards carrying a blade you would not otherwise main. Everything on this page is about that first slot; the full blade index covers all 26 across the three classes, and the <a href=\"/weapons\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">weapons hub</a> covers the system and the Phantom Edges.</p><p>The ten are worth reading together rather than one at a time, because the pattern is in the spread: two are handed to you by the story, two are tied to bells, four sit in the open world, one is a boss drop and one only exists as a Tempering result. No two of them are obtained the same way twice in a row.</p>"
     },
     {
       "id": "table",
       "title": "All Ten, Grouped by How You Get Them",
-      "content": "<p>Sorted by acquisition route rather than alphabetically. The route is the only thing about these ten that is reliably documented; damage, scaling and speed are not printed by the game for any individual weapon, so no column here pretends to rank them by strength.</p><table><thead><tr><th>Blade</th><th>Route</th><th>Where</th><th>Property</th></tr></thead><tbody><tr><td><a href=\"/sanguine\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Sanguine (血刃)</a></td><td>Story reward</td><td>The starting blade</td><td>Tempers into Infernal Rouge at level 5</td></tr><tr><td><a href=\"/wooden-sanguine\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Wooden Sanguine</a></td><td>Story reward</td><td>Soul's childhood blade</td><td>-</td></tr><tr><td><a href=\"/jagged-steel\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Jagged Steel (残钢)</a></td><td>Bell</td><td>Weeping Creek Valley, Rustblade Pavilion bell</td><td>Slashes cause Bleeding</td></tr><tr><td><a href=\"/tianxuan-bronze-sword\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Tianxuan Bronze Sword</a></td><td>Bell</td><td>Village of Lu, The Lady Grounds bell</td><td>High shield-break</td></tr><tr><td><a href=\"/freezing-chaos\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Freezing Chaos</a></td><td>World pickup</td><td>Crimson Forest, Threadbound Great Tree</td><td>-</td></tr><tr><td><a href=\"/soft-snake-sword\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Soft Snake Sword (灵蛇软剑)</a></td><td>World pickup</td><td>Mandate Encampment, Path of the Baishan's Fall</td><td>Deflects attacks and cuts threads</td></tr><tr><td><a href=\"/the-fanatics-broken-blade\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">The Fanatic's Broken Blade</a></td><td>World pickup</td><td>Crimson Forest, Pangzhen Bridge Overlook</td><td>Drinking lets the blade be thrown</td></tr><tr><td><a href=\"/wild-oriole-sword\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Wild Oriole Sword</a></td><td>World pickup</td><td>Village of Lu, Puppet Testing Grounds</td><td>-</td></tr><tr><td><a href=\"/aureate\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Aureate</a></td><td>Boss drop</td><td>Mount Soulrend, from Zuo Shang</td><td>Mimics Zuo Shang's Golden Sword Energy</td></tr><tr><td><a href=\"/infernal-rouge\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Infernal Rouge (炼狱红妆)</a></td><td>Tempering</td><td>Sanguine at upgrade level 5</td><td>Bloodline Rebirth</td></tr></tbody></table><p>Two notes on the table. <em>Freezing Chaos</em> is recorded at the Threadbound Great Tree in Crimson Forest, but one checklist attributes it to Yucong instead; the page for it carries the discrepancy rather than picking a side. <em>Wild Oriole Sword</em> is listed as Mu Xiaokui's blade in the Puppet Testing Grounds, which reads more like who was carrying it than where it lies.</p>"
+      "content": "<p>Sorted by acquisition route rather than alphabetically. The route is the only thing about these ten that is reliably documented; damage, scaling and speed are not printed by the game for any individual weapon, so no column here pretends to rank them by strength.</p><table><thead><tr><th>Blade</th><th>Route</th><th>Where</th><th>Property</th></tr></thead><tbody><tr><td>Sanguine (血刃)</td><td>Story reward</td><td>The starting blade</td><td>Tempers into Infernal Rouge at level 5</td></tr><tr><td>Wooden Sanguine</td><td>Story reward</td><td>Soul's childhood blade</td><td>-</td></tr><tr><td>Jagged Steel (残钢)</td><td>Bell</td><td>Weeping Creek Valley, Rustblade Pavilion bell</td><td>Slashes cause Bleeding</td></tr><tr><td>Tianxuan Bronze Sword</td><td>Bell</td><td>Village of Lu, The Lady Grounds bell</td><td>High shield-break</td></tr><tr><td>Freezing Chaos</td><td>World pickup</td><td>Crimson Forest, Threadbound Great Tree</td><td>-</td></tr><tr><td>Soft Snake Sword (灵蛇软剑)</td><td>World pickup</td><td>Mandate Encampment, Path of the Baishan's Fall</td><td>Deflects attacks and cuts threads</td></tr><tr><td>The Fanatic's Broken Blade</td><td>World pickup</td><td>Crimson Forest, Pangzhen Bridge Overlook</td><td>Drinking lets the blade be thrown</td></tr><tr><td>Wild Oriole Sword</td><td>World pickup</td><td>Village of Lu, Puppet Testing Grounds</td><td>-</td></tr><tr><td>Aureate</td><td>Boss drop</td><td>Mount Soulrend, from Zuo Shang</td><td>Mimics Zuo Shang's Golden Sword Energy</td></tr><tr><td>Infernal Rouge (炼狱红妆)</td><td>Tempering</td><td>Sanguine at upgrade level 5</td><td>Bloodline Rebirth</td></tr></tbody></table><p>Two notes on the table. <em>Freezing Chaos</em> is recorded at the Threadbound Great Tree in Crimson Forest, but one checklist attributes it to Yucong instead; the page for it carries the discrepancy rather than picking a side. <em>Wild Oriole Sword</em> is listed as Mu Xiaokui's blade in the Puppet Testing Grounds, which reads more like who was carrying it than where it lies.</p>"
     },
     {
       "id": "bells",
@@ -46,7 +64,7 @@
     {
       "id": "next",
       "title": "Where to Go Next",
-      "content": "<p>The other two families get the same treatment on their own pages, and the class-by-class view sits above them:</p><ul><li><a href=\"/blades\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">All 26 blades</a> — the full index, one row per blade across all three classes.</li><li><a href=\"/weapons\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Weapons hub</a> — the slot system, the Tempering tree, the upgrade materials and the 16 Phantom Edges.</li><li><a href=\"/phantom-edges\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Phantom Edges</a> — the secondary slots, which change what a fight is about rather than how hard it hits.</li><li><a href=\"/combat\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Combat</a> — Sha-chi, the stamina refund on swap, and why blocking everything drains the pool at the worst moment.</li><li><a href=\"/boss-list\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Boss list</a> — the named fights that several of these bells anchor.</li></ul>"
+      "content": "<p>The other two families get the same treatment on their own pages, and the class-by-class view sits above them:</p><ul><li>All 26 blades — the full index, one row per blade across all three classes.</li><li><a href=\"/weapons\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Weapons hub</a> — the slot system, the Tempering tree, the upgrade materials and the 16 Phantom Edges.</li><li><a href=\"/phantom-edges\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Phantom Edges</a> — the secondary slots, which change what a fight is about rather than how hard it hits.</li><li><a href=\"/combat\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Combat</a> — Sha-chi, the stamina refund on swap, and why blocking everything drains the pool at the worst moment.</li><li><a href=\"/boss-list\" style=\"color:var(--accent);text-decoration:underline;text-underline-offset:2px\">Boss list</a> — the named fights that several of these bells anchor.</li></ul>"
     },
     {
       "id": "status",
