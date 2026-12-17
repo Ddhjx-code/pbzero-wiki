@@ -1,13 +1,33 @@
 {
   "slug": "pc-requirements",
-  "title": "Phantom Blade Zero PC Requirements - What Is Confirmed",
-  "description": "System requirements for Phantom Blade Zero on PC have not been published. Here is what is confirmed - Unreal Engine 5, native DLSS 4.5, ray-traced reflections - and how to judge your hardware before the October 29 release.",
+  "title": "Phantom Blade Zero PC Requirements - Minimum & Recommended",
+  "description": "Phantom Blade Zero PC requirements are published: minimum is a GTX 1660 6GB / RX 5500 XT 8GB with 16GB RAM for 1080p30; recommended is an RTX 3060 Ti 8GB / RX 6700 XT 12GB for 1440p60. 145GB SSD, Windows 10/11 64-bit, DirectX 12.",
   "keyword": "phantom blade zero pc requirements",
-  "lastUpdated": "2026-10-26",
+  "lastUpdated": "2026-12-17",
   "facts": [
     {
-      "label": "System requirements",
-      "value": "Published alongside the October 2026 preview coverage"
+      "label": "Minimum GPU",
+      "value": "GTX 1660 6GB / RX 5500 XT 8GB"
+    },
+    {
+      "label": "Recommended GPU",
+      "value": "RTX 3060 Ti 8GB / RX 6700 XT 12GB"
+    },
+    {
+      "label": "RAM",
+      "value": "16 GB (both tiers)"
+    },
+    {
+      "label": "Storage",
+      "value": "145 GB, SSD required"
+    },
+    {
+      "label": "OS",
+      "value": "Windows 10/11 64-bit, DirectX 12"
+    },
+    {
+      "label": "Source",
+      "value": "Steam store listing, read 17 December 2026"
     },
     {
       "label": "Engine",
@@ -15,19 +35,7 @@
     },
     {
       "label": "Upscaling",
-      "value": "Native DLSS 4.5 support"
-    },
-    {
-      "label": "Ray tracing",
-      "value": "Ray-traced reflections and shadows"
-    },
-    {
-      "label": "Storefronts",
-      "value": "Steam, Epic Games Store"
-    },
-    {
-      "label": "Console",
-      "value": "PlayStation 5 (timed exclusive, 12 months)"
+      "value": "Native DLSS 4.5; both targets assume upscaling"
     },
     {
       "label": "Release date",
@@ -35,52 +43,39 @@
     },
     {
       "label": "Anti-tamper",
-      "value": "Denuvo confirmed on PC"
-    },
-    {
-      "label": "Path tracing",
-      "value": "Supported on PC, on top of ray-traced reflections and shadows"
-    },
-    {
-      "label": "Review performance",
-      "value": "Split: Screen Rant says PC 'barely ever skips a frame'; Combo Infinito lists PC performance as a flaw - neither published specs or frame-time data"
+      "value": "Denuvo"
     }
   ],
   "sections": [
     {
       "id": "status",
-      "title": "The Requirements Are Not Out Yet",
-      "content": "<p><strong>S-GAME has not published minimum or recommended PC specifications.</strong> Any table you see listing a specific GPU, CPU or RAM requirement before launch is either copied from another Unreal Engine 5 game or guessed.</p><p>That includes this page - so instead of inventing numbers, this page records what is actually confirmed and what those facts imply about your hardware.</p>"
-    },
-    {
-      "id": "confirmed-tech",
-      "title": "What Is Confirmed",
-      "content": "<table><thead><tr><th>Feature</th><th>Status</th><th>What it means for hardware</th></tr></thead><tbody><tr><td>Unreal Engine 5</td><td>Confirmed</td><td>Baseline VRAM and CPU demand of a current-gen UE5 title</td></tr><tr><td>Native DLSS 4.5</td><td>Confirmed</td><td>NVIDIA cards get frame generation and upscaling from day one</td></tr><tr><td>Ray-traced reflections</td><td>Confirmed</td><td>The most expensive feature; expect a large performance gap on/off</td></tr><tr><td>Ray-traced shadows</td><td>Confirmed</td><td>Second-largest cost; likely a separate toggle</td></tr><tr><td>Steam Deck / handheld</td><td>Not addressed</td><td>No statement yet</td></tr><tr><td>FSR / XeSS support</td><td>Not announced</td><td>DLSS being native does not confirm AMD or Intel upscaling</td></tr></tbody></table>"
+      "title": "The Short Answer: Minimum and Recommended Specs",
+      "content": "<p><strong>Phantom Blade Zero&rsquo;s PC requirements are published.</strong> Minimum is a GeForce GTX 1660 6GB or Radeon RX 5500 XT 8GB, 16GB RAM and an Intel Core i7-8700K or Ryzen 5 3600 for 1080p at 30fps with upscaling. Recommended is a GeForce RTX 3060 Ti 8GB or Radeon RX 6700 XT 12GB, 16GB RAM and a Core i5-10600K or Ryzen 5 5600X for 1440p at 60fps with upscaling. Both tiers need Windows 10/11 64-bit, DirectX 12 and 145GB of SSD space.</p><table><thead><tr><th></th><th>Minimum</th><th>Recommended</th></tr></thead><tbody><tr><td><strong>OS</strong></td><td>Windows 10/11 (64-bit required)</td><td>Windows 10/11 (64-bit required)</td></tr><tr><td><strong>CPU</strong></td><td>Intel Core i7-8700K / AMD Ryzen 5 3600</td><td>Intel Core i5-10600K / AMD Ryzen 5 5600X</td></tr><tr><td><strong>RAM</strong></td><td>16 GB</td><td>16 GB</td></tr><tr><td><strong>GPU</strong></td><td>NVIDIA GeForce GTX 1660 6GB / AMD Radeon RX 5500 XT 8GB</td><td>NVIDIA GeForce RTX 3060 Ti 8GB / AMD Radeon RX 6700 XT 12GB</td></tr><tr><td><strong>DirectX</strong></td><td>Version 12</td><td>Version 12</td></tr><tr><td><strong>Storage</strong></td><td>145 GB available space, SSD required</td><td>145 GB available space, SSD required</td></tr><tr><td><strong>Target</strong></td><td>1080p / 30 FPS with upscaling enabled</td><td>1440p / 60 FPS with upscaling enabled</td></tr></tbody></table><p class=\"text-sm\">Source: the <a href=\"https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/\" rel=\"noopener nofollow\" target=\"_blank\">Steam store listing</a>, read 17 December 2026. Both tiers were still listed in full on that date.</p>"
     },
     {
       "id": "what-to-expect",
-      "title": "What You Can Reasonably Expect",
-      "content": "<p>Reasoned inference, clearly labelled as such - <strong>not a spec sheet</strong>:</p><ul><li><strong>VRAM will be the limiting factor.</strong> A UE5 game with ray-traced reflections and shadows on a large, dense world is not going to be comfortable at 8GB. Modern AAA titles with similar features commonly ask for more.</li><li><strong>DLSS 4.5 being native is good news for NVIDIA owners.</strong> Frame generation should carry a mid-range card much further than raw rasterisation would.</li><li><strong>AMD and Intel owners should wait for the requirements post.</strong> DLSS being announced natively says nothing about FSR or XeSS, and there is no confirmation either way.</li><li><strong>Ray tracing will be the settings switch, not the CPU.</strong> If you need headroom, turn reflections down before you consider the hardware inadequate.</li></ul>"
+      "title": "What the Two Tiers Mean",
+      "content": "<p>The two targets are both upscaling-assisted, not native-resolution guarantees: the minimum tier is 1080p at 30fps, the recommended tier moves to 1440p at 60fps. That matters more here than on most games because parry timing is the core skill check, and frame-time consistency is what a parry window depends on.</p><ul><li><strong>RAM and storage are the fixed floor.</strong> Both tiers pin 16GB of RAM and 145GB of SSD space, so those two requirements disqualify a machine before the GPU tier comes into it.</li><li><strong>The minimum GPU is a 6GB card; the recommended tier is 8GB+.</strong> The gap between a GTX 1660 6GB and an RTX 3060 Ti is the jump from 1080p30 to 1440p60 under upscaling.</li><li><strong>An SSD is explicitly required.</strong> The listing does not offer a hard-drive fallback at either tier.</li></ul>"
+    },
+    {
+      "id": "confirmed-tech",
+      "title": "Other Confirmed PC Features",
+      "content": "<table><thead><tr><th>Feature</th><th>Status</th><th>What it means</th></tr></thead><tbody><tr><td>Unreal Engine 5</td><td>Confirmed</td><td>Engine the shipping game runs on</td></tr><tr><td>Native DLSS 4.5</td><td>Confirmed</td><td>NVIDIA upscaling and frame generation on supported cards</td></tr><tr><td>Ray-traced reflections</td><td>Confirmed</td><td>Reflections are ray traced; a separate graphics setting</td></tr><tr><td>Ray-traced shadows</td><td>Confirmed</td><td>Second ray-traced effect, also switchable</td></tr><tr><td>Path tracing</td><td>Supported</td><td>On top of ray-traced reflections and shadows</td></tr><tr><td>Denuvo anti-tamper</td><td>Confirmed</td><td>Third-party DRM on the Steam release</td></tr><tr><td>FSR / XeSS support</td><td>Not announced</td><td>DLSS being native does not confirm AMD or Intel upscaling</td></tr></tbody></table>"
     },
     {
       "id": "when",
-      "title": "When the Real Numbers Arrive",
-      "content": "<p>Requirements are normally published by the publisher in the weeks before release, on the Steam store page and the official site. With an October 29, 2026 launch, expect them during October.</p><p>Two reliable signals that they are out: the Steam store page gaining a System Requirements section, and an official post from <a href=\"/s-game\">S-GAME</a> or the game's channels. Until then, treat every number as unconfirmed.</p>"
-    },
-    {
-      "id": "related",
-      "title": "Related",
-      "content": "<p>The <a href=\"/release-date\">release date page</a> tracks the schedule. If you are deciding whether to pre-order while waiting for the specs, the pre-order guide explains what you do and do not gain by committing early - the short version is that the announced bonuses are both obtainable in-game.</p>"
-    },
-    {
-      "id": "what-changed-this-week",
-      "title": "What changed this week",
-      "content": "<p>Two PC details arrived with the October preview round: the game ships with <strong>Denuvo anti-tamper</strong>, and it supports <strong>path tracing</strong> in addition to the ray-traced reflections already listed. Official system requirements were published alongside that coverage.</p><p>A caution worth carrying into launch week: one preview team reported <em>rare but extreme</em> frame-rate drops even on a high-end PC, and the preview build was PC-only, so PlayStation 5 performance has not been independently seen.</p>"
+      "title": "Where These Numbers Come From",
+      "content": "<p>S-GAME lists both tiers on the Steam store page, not in a separate spec sheet. Steam asks for 145GB of available space; the PS5 preload listing was 134.857GB before patches, so use the Steam figure for PC planning. Requirements can still change with later patches, so re-check the store page before buying for a machine sitting exactly on the minimum line.</p>"
     },
     {
       "id": "review-performance",
       "title": "What The Reviews Say About Performance",
-      "content": "<p>Reviews lifted 25-26 October 2026 and the performance picture got closer, not settled:</p><ul><li><strong>Screen Rant (9/10)</strong> reports PC performance that &quot;barely ever skips a frame&quot;. That is one reviewer on one machine, with no hardware list and no frame-time capture published alongside it.</li><li><strong>Combo Infinito (95)</strong> names PC performance as one of the things keeping the game from perfection.</li><li><strong>Critical Hits</strong>, in the review that leaked before the embargo and was deleted, described smooth visuals in Balanced mode on a base PS5 - PlayStation hardware, not PC.</li><li><strong>The October previews</strong> had flagged unstable frame rates during heavy combat, which is part of why the release was pushed from 9 September.</li></ul><p>Two things are missing and you should hold the page to them: measured frame-pacing data, and any testing of the <strong>Denuvo</strong> anti-tamper that ships on the PC release. For a game whose parry windows are its core skill check, average FPS is the wrong statistic - frame-time consistency is the one that matters, and nobody has published it yet. Digital Foundry-style breakdowns normally land on or after the launch date, so check back.</p><p>Meanwhile the published requirements stand: Windows 10/11 64-bit, 16 GB RAM, an <strong>SSD install</strong> (roughly 135 GB, see <a href=\"/release-date\">release date</a>), with the GTX 1660 6 GB / RX 5500 XT 8 GB minimum tier targeting 1080p30 <em>with upscaling</em> rather than without it. Read the minimum line as an upscaling-assisted target.</p>"
+      "content": "<p>Reviews lifted 25-26 October 2026 and the performance picture got closer, not settled:</p><ul><li><strong>Screen Rant (9/10)</strong> reports PC performance that &quot;barely ever skips a frame&quot;. That is one reviewer on one machine, with no hardware list and no frame-time capture published alongside it.</li><li><strong>Combo Infinito (95)</strong> names PC performance as one of the things keeping the game from perfection.</li><li><strong>Critical Hits</strong>, in the review that leaked before the embargo and was deleted, described smooth visuals in Balanced mode on a base PS5 - PlayStation hardware, not PC.</li><li><strong>The October previews</strong> had flagged unstable frame rates during heavy combat; the studio&rsquo;s own delay to 29 October was justified partly on visual polish.</li></ul><p>Two things are still missing: measured frame-pacing data, and any testing of the <strong>Denuvo</strong> anti-tamper that ships on the PC release. For a game whose parry windows are its core skill check, frame-time consistency is the number that matters, and nobody has published it yet.</p><p>Meanwhile the published requirements stand, as tabled at the top of this page: Windows 10/11 64-bit, 16GB RAM, a 145GB SSD install, and a GTX 1660 6GB / RX 5500 XT 8GB minimum tier targeting 1080p30 <em>with upscaling</em> rather than without it.</p>"
+    },
+    {
+      "id": "related",
+      "title": "Related",
+      "content": "<p>The <a href=\"/release-date\">release date page</a> tracks the launch timeline. For playtime see <a href=\"/how-long-to-beat\">how long to beat</a>, and for what critics said about the PC build see <a href=\"/reviews\">reviews</a>.</p>"
     }
   ]
 }

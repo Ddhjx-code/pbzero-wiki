@@ -3,7 +3,7 @@
   "title": "Phantom Blade Zero FAQ - Developer, Country, Weapons & Bosses",
   "description": "Straight answers to the questions people actually ask about Phantom Blade Zero: who makes it, which country it comes from, how many weapons and bosses there are, and whether it is a Soulslike.",
   "keyword": "phantom blade zero faq",
-  "lastUpdated": "2026-11-18",
+  "lastUpdated": "2026-12-17",
   "sections": [
     {
       "id": "who-makes-it",
@@ -38,7 +38,7 @@
     {
       "id": "how-many-bosses",
       "title": "How many bosses are there?",
-      "content": "<p><strong>S-Game has not disclosed a boss count</strong>, and this is deliberate rather than an oversight. In a developer Q&amp;A, Soulframe Liang said:</p><blockquote><p>\"There are a considerable number of unique and distinctive bosses in the game, but the specific quantity cannot be disclosed yet. Additionally, there are also plenty of secret bosses concealed in the deepest corners of dungeons.\"</p></blockquote><p>So while any specific number you see quoted before launch is speculation, two things <em>are</em> confirmed:</p><ul><li>Bosses are the centrepiece of the game by design - the studio calls them \"the game's highlights\"</li><li>There are <strong>secret bosses</strong> hidden in dungeons, beyond the critical path</li></ul><p>We will update this answer once a figure is officially published.</p>"
+      "content": "<p><strong>S-GAME has never published a single official boss count.</strong> In a developer Q&amp;A before release, Soulframe Liang said:</p><blockquote><p>\"There are a considerable number of unique and distinctive bosses in the game, but the specific quantity cannot be disclosed yet. Additionally, there are also plenty of secret bosses concealed in the deepest corners of dungeons.\"</p></blockquote><p>What can be said now that the game is out: the <a href=\"/boss-list\">boss list</a> records <strong>60 encounters</strong> across eight regions and the Mirage Estate - 34 on the story path and 26 optional or recurring. That fits the director's pre-release wording of \"50 or more\"; no studio figure exists to check it against.</p><p>Two points from that Q&amp;A still hold:</p><ul><li>Bosses are the centrepiece of the game by design - the studio calls them \"the game's highlights\"</li><li>There are <strong>secret bosses</strong> hidden in dungeons, beyond the critical path</li></ul>"
     },
     {
       "id": "soulslike",
